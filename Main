@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>História dos Jogos Eletrônicos</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+    }
+
+    header {
+      padding: 10px;
+      background-color: #f0f0f0;
+    }
+
+    header img {
+      width: 200px;
+      height: auto;
+    }
+
+    .bar {
+      height: 4px;
+      background-color: #ccc;
+    }
+
+    .content {
+      display: flex;
+      min-height: 80vh;
+    }
+
+    nav.sidebar {
+      width: 200px;
+      padding: 20px;
+      background-color: #e8e8e8;
+    }
+
+    main.main {
+      flex: 1;
+      padding: 20px;
+      background-color: #ffffff;
+    }
+
+    aside.anchors {
+      width: 200px;
+      padding: 20px;
+      background-color: #e8e8e8;
+    }
+
+    footer.footer {
+      padding: 10px;
+      background-color: #f0f0f0;
+      text-align: center;
+    }
+
+     p {
+    margin-top: 1em;
+    margin-bottom: 1em;
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Imagens/logo_historia_jogos.svg" alt="Logotipo">
+  </header>
+
+
+  <section class="content">
+    <nav class="sidebar">
+      <h2>Navegação</h2>
+      <ul>
+        <li><a href="https://pt.wikipedia.org/wiki/Hist%C3%B3ria_dos_jogos_eletr%C3%B4nicos" target="_blank">História dos jogos eletrônicos</a></li>
+        <li><a href="https://pt.wikipedia.org/wiki/OXO" target="_blank">Sobre o OXO</a></li>
+      </ul>
+    </nav>
+
+    <main class="main">
+      <h1>A História dos Jogos Eletrônicos</h1>
+      
+      <h2 id="inicio">O Início</h2>
+      <p>A história dos jogos eletrônicos teve início quando os acadêmicos começaram a projetar jogos simples, simuladores e programas de inteligência artificial, como parte de suas pesquisas em ciência da computação. Somente a partir das décadas de 1970 e 1980 é que os jogos eletrônicos se tornaram populares, quando jogos de arcade, console de jogos eletrônicos e jogos de computador foram introduzidos ao público em geral. Desde então, os jogos eletrônicos tornaram-se uma forma popular de entretenimento e uma parte da cultura moderna em diversas regiões do mundo.</p>
+      
+      <h2>Primórdios dos jogos eletrônicos (décadas de 1950 e 1960)</h2>
+      <p>A história dos jogos eletrônicos começa ainda na década de 1950, quando computadores ainda eram enormes máquinas restritas a universidades e laboratórios de pesquisa. Um dos primeiros jogos reconhecidos foi o Nimrod (1951), criado para jogar o jogo de lógica Nim. Pouco depois, em 1952, Alexander S. Douglas criou o OXO, uma versão digital do jogo da velha desenvolvida para o computador EDSAC. Esses jogos não tinham fins comerciais ou recreativos no sentido moderno, mas foram passos importantes no uso da computação para entretenimento.</p>
+      <figure>
+        <img src="Imagens/OXO_emulado.png" alt="imagem de um dos primeiros jogos criado, OXO, um jogo da velha">
+         <figcaption>OXO, versão digital do jogo da velha</figcaption>
+      </figure>
+    
+      <p>Em 1958, o físico William Higinbotham desenvolveu o Tennis for Two, um dos primeiros jogos criados com o propósito de entreter. Ele foi exibido em um osciloscópio e simulava uma partida de tênis de mesa. Já em 1962, surgiu um marco definitivo na história dos jogos eletrônicos: Spacewar!, criado por Steve Russell e outros programadores do MIT. Esse jogo, rodando no computador PDP-1, apresentava duas naves em combate espacial e foi amplamente distribuído entre centros de pesquisa, se tornando um dos primeiros jogos eletrônicos realmente difundidos.</p>
+
+      <h2>O surgimento dos consoles domésticos e a era dos arcades (décadas de 1970 e 1980)</h2>
+      <p>Na década de 1970, os jogos eletrônicos começaram a ganhar caráter comercial. Em 1972, foi lançado o Magnavox Odyssey, o primeiro console doméstico da história. Ele permitia que os jogadores interagissem com jogos simples na televisão, usando cartões plásticos para variar os títulos disponíveis. No mesmo ano, a Atari foi fundada e lançou Pong, um jogo de tênis de mesa simples que rapidamente se tornou um fenômeno nos arcades, dando início a uma verdadeira febre mundial pelos jogos eletrônicos.</p>
+      <p>Durante os anos seguintes, a indústria viveu o que ficou conhecido como a "Era de Ouro dos Arcades", entre o final dos anos 1970 e o começo dos anos 1980. Jogos como Space Invaders (1978), Pac-Man (1980), Donkey Kong (1981) e Galaga (1981) marcaram essa fase, trazendo inovação gráfica, trilhas sonoras marcantes e jogabilidade viciante. Paralelamente, os consoles domésticos evoluíram: a segunda geração, com o Atari 2600 (1977), popularizou o uso de cartuchos intercambiáveis e fortaleceu o mercado doméstico.</p>
+      <p>Entretanto, o crescimento descontrolado da indústria levou à crise de 1983. A baixa qualidade de muitos jogos, somada à saturação de consoles no mercado e à perda de confiança dos consumidores, causou uma queda brusca nas vendas e no interesse pelos videogames, especialmente nos Estados Unidos. A indústria só se recuperaria alguns anos depois.</p>
+
+      <h2>A revitalização da indústria e a consolidação das franquias (décadas de 1980 e 1990)</h2>
+      <p>A recuperação da indústria dos jogos se deu com a chegada da terceira geração de consoles, marcada pelo lançamento do Nintendo Entertainment System (NES) em 1985. A Nintendo revitalizou o mercado ao impor padrões de qualidade para os jogos lançados e ao criar personagens carismáticos, como Mario, Zelda e Metroid, que viriam a se tornar ícones da cultura pop. O sucesso do NES e do Master System, da Sega, marcou o início da rivalidade entre as duas empresas japonesas.</p>
+      <p>A quarta geração, nos anos 1990, foi protagonizada pela guerra entre o Super Nintendo e o Mega Drive. Os gráficos de 16 bits permitiram experiências visuais mais ricas, trilhas sonoras mais elaboradas e histórias mais complexas. Jogos como The Legend of Zelda: A Link to the Past, Sonic the Hedgehog e Street Fighter II marcaram essa época. Essa foi também a era das locadoras de jogos e do fortalecimento da comunidade gamer.</p>
+      <p>Na quinta geração, a principal mudança foi a transição dos gráficos em 2D para 3D. Consoles como o PlayStation, da Sony, o Nintendo 64 e o Sega Saturn trouxeram uma revolução visual e de jogabilidade. Além disso, a adoção do CD-ROM como mídia permitiu jogos mais longos, com vídeos, trilhas sonoras completas e mais espaço para conteúdo. Títulos como Final Fantasy VII, Super Mario 64, Tomb Raider e Resident Evil definiram os novos padrões da indústria.</p>
+
+      <h2>A era da internet, dos gráficos avançados e da competição global (anos 2000 em diante)</h2>
+      <p>Nos anos 2000, a sexta geração de consoles foi marcada por gráficos ainda mais realistas e pela entrada da internet como elemento central dos jogos. O PlayStation 2, o Nintendo GameCube e o Xbox permitiram jogatinas online, introduziram novos gêneros e popularizaram franquias como Halo, GTA: San Andreas e God of War. O PlayStation 2, em especial, se tornaria o console mais vendido da história.</p>
+      <p>A sétima geração (PlayStation 3, Xbox 360 e Wii) consolidou o jogo online, os serviços digitais e a introdução de controles por movimento. O Wii, por exemplo, se destacou por atrair públicos fora do nicho tradicional gamer. A Sony e a Microsoft investiram em redes como a PlayStation Network e a Xbox Live, estabelecendo comunidades online robustas e modelos de negócios baseados em conteúdo digital.</p>
+      <p>A oitava geração expandiu ainda mais as possibilidades, com consoles como o PlayStation 4, o Xbox One e o Nintendo Switch, que ofereceram gráficos de altíssima definição, jogos híbridos entre portátil e console de mesa e integração com redes sociais. Nessa fase, os jogos independentes ganharam destaque, e a distribuição digital passou a superar a física em muitos mercados. Também foi o início do crescimento da cultura dos eSports, dos streamings e das transmissões ao vivo.</p>
+
+      <h2>Os jogos na atualidade: mobilidade, realidade virtual e serviços em nuvem</h2>
+      <p>Atualmente, a indústria dos jogos eletrônicos é uma das maiores do mundo em termos de faturamento, superando inclusive o cinema e a música. Com a nona geração (PlayStation 5, Xbox Series X|S), vemos gráficos em 4K, taxas de atualização altíssimas e experiências mais imersivas. A realidade virtual e aumentada vêm ganhando espaço, com jogos como Beat Saber, Half-Life: Alyx e Pokémon Go mostrando diferentes formas de interação.</p>
+      <p>Além dos consoles e PCs, os jogos mobile se tornaram um fenômeno mundial. Títulos como Candy Crush, Clash of Clans, PUBG Mobile e Genshin Impact mostram que o celular se consolidou como plataforma legítima para jogos complexos e de grande alcance. Outro avanço importante é o jogo em nuvem (cloud gaming), que permite ao jogador acessar jogos pesados diretamente pela internet, sem necessidade de consoles potentes.</p>
+      <p>Hoje, o mercado dos jogos eletrônicos é multifacetado, abrangendo consoles, PC, mobile, realidade virtual, eSports, jogos indie e jogos como serviço (Games as a Service). Ele representa não apenas uma forma de entretenimento, mas também de arte, sociabilidade, aprendizado e até profissionalização.</p>
+
+    </main>
+
+    <aside class="anchors">
+      <h2>Neste Artigo</h2>
+      <ul>
+        <li><a href="inicio"> O Início</a></li>
+        <li><a href="primordio"> Os Primórdios dos Jogos</a></li>
+        <li><a href="surgimento"> Consoles Domésticos</a></li>
+        <li><a href="franquias"> Reinício da Indústria</a></li>
+        <li><a href="internet"> A Era da Internet</a></li>
+        <li><a href="atualidade"> Os Jogos no Mundo Moderno</a></li>
+      </ul>
+    </aside>
+  </section>
+
+  <footer class="footer">
+    Rodapé da página
+  </footer>
+
+</body>
+</html>
